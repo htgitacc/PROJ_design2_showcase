@@ -16,6 +16,31 @@ A folyamatot még átvizsgáljuk, változhat.*
 - Kimenet: többoldalas, telefonon is jól használható weboldal.
 - A képek egyelőre **feliratos próbaképek**.
 
+## Képek
+
+*Ideiglenes képek, később cseréljük őket. A hátterek helykitöltők, az adatok kitaláltak.
+A kávés oldal egy másik, kitalált próbaprojekt (Bronz Bab Kávépörkölő).*
+
+**A folyamat webes felülete: hol tart a projekt**
+
+![Vezérlőpult a projekt haladásával](kepek/1-pult-haladas.png)
+
+**Látványterv: színek**
+
+![Színpaletta](kepek/2-kaves-designterv-szinek.png)
+
+**Látványterv: nyitóoldal**
+
+![Látványterv nyitóoldala](kepek/3-kaves-designterv.png)
+
+**Az elkészült oldal számítógépen**
+
+![Kész oldal számítógépen](kepek/4-kaves-oldal.png)
+
+**Ugyanaz telefonon**
+
+<img src="kepek/5-kaves-oldal-mobil.png" alt="Kész oldal telefonon" width="300">
+
 ## A folyamat
 
 | Lépés | Mi történik? | Ember dolga |
